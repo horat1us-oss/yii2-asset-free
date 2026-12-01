@@ -31,7 +31,7 @@ jobs:
       - name: Validate composer.json
         run: composer validate
 
-      # Fails the job if the lock can't be installed; test.sh would treat a failed install as a pass
+      # Fails the job if dependencies can't be installed; test.sh would treat a failed install as a pass
       - name: Install dependencies
         run: composer install --prefer-dist --no-progress
 
