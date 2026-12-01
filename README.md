@@ -2,7 +2,7 @@
 
 [![Latest Stable Version](https://poser.pugx.org/horat1us/yii2-asset-free/version)](https://packagist.org/packages/horat1us/yii2-asset-free)
 [![Total Downloads](https://poser.pugx.org/horat1us/yii2-asset-free/downloads)](https://packagist.org/packages/horat1us/yii2-asset-free)
-[![Test](https://github.com/Horat1us/yii2-asset-free/actions/workflows/php.yml/badge.svg?branch=master)](https://github.com/Horat1us/yii2-asset-free/actions/workflows/php.yml)
+[![Test](https://github.com/horat1us-oss/yii2-asset-free/actions/workflows/php.yml/badge.svg?branch=master)](https://github.com/horat1us-oss/yii2-asset-free/actions/workflows/php.yml)
 
 Disable installing *bower-asset* packages for Yii2. 
 
